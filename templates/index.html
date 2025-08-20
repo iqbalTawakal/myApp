@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Upload Laporan{% endblock %}
+{% block content %}
+<div class="card p-4 shadow">
+  <h3>Upload Laporan Ekonomi</h3>
+  <form method="POST" enctype="multipart/form-data">
+    <div class="mb-3">
+      <label class="form-label">Pilih file (CSV atau TXT)</label>
+      <input type="file" name="file" class="form-control" required>
+    </div>
+    <button type="submit" class="btn btn-success">Upload</button>
+  </form>
+</div>
+{% endblock %}

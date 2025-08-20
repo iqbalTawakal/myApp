@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}Dashboard{% endblock %}
+{% block content %}
+{% if mode == "csv" %}
+  <div class="card p-4 shadow mb-4">
+    <h4>Visualisasi Ekonomi</h4>
+    <img src="/{{ img1 }}" class="img-fluid mb-3" alt="Grafik 1">
+    <img src="/{{ img2 }}" class="img-fluid" alt="Grafik 2">
+  </div>
+{% elif mode == "txt" %}
+  <div class="card p-4 shadow mb-4">
+    <h4>Laporan Asli</h4>
+    <p>{{ report }}</p>
+  </div>
+  <div class="card p-4 shadow">
+    <h4>Analisis AI</h4>
+    <p>{{ summary }}</p>
+  </div>
+{% endif %}
+{% endblock %}

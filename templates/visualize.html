@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Visualisasi Data{% endblock %}
+{% block content %}
+<h3>📈 Visualisasi Data Ekonomi</h3>
+<div class="row">
+  <div class="col-md-6">
+    <img src="/{{ line_chart }}" class="img-fluid shadow rounded">
+  </div>
+  <div class="col-md-6">
+    <img src="/{{ bar_chart }}" class="img-fluid shadow rounded">
+  </div>
+</div>
+<a href="/" class="btn btn-secondary mt-3">Kembali</a>
+{% endblock %}
